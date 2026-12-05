@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+  <html lang="en"><head><script src="/.nekoweb-api/static/site.js" defer></script>
+   <link rel="shortcut icon" href="https://witch-of-starlight.neocities.org/Keke.webp">
+   <title>Games</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="medialog.css">
+    <link rel="stylesheet" type="text/css" href="games.css">
+    <link rel="stylesheet" type="text/css" href="carousel.css">
+    <link rel="stylesheet" href="https://strawberrynose.neocities.org/webring/onionring.css">
+    <link rel="stylesheet" href="https://dsring.neocities.org/dswidget/onionring.css">
+    <script src="loader.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body onload="loader()">
+<div id="loader"><p class="loadtext">Please Wait Warmly!</p></div>
+<div style="display:none;" id="loaderdiv">
+<div class="container">
+<header><h1>Witch of Starlight</h1></header>
+<main>
+<div class="guile-shaped-box"><img src="sprites/sf-guile.gif" class="guile" alt=""></div>
+<h2>Games</h2>
+<div class="guile-shaped-box"><img src="sprites/sf-guile.gif" class="guile" style="transform:rotateY(180deg);" alt=""></div><br>
+<div class="hover">
+<a href="#Playing">Playing</a>&nbsp;
+<a href="#Played">Played</a>&nbsp;
+<a href="#Backlog">Backlog</a>&nbsp;
+<a href="#Wishlist">Wishlist</a><br>&nbsp;
+</div>
+<div class="systems" id="myBtnContainer">
+<button class="btn activeID shine" onclick="filterSelection('all')"><h4>All</h4></button>
+<button class="btn shine" onclick="filterSelection('sw')"><img src="sprites/sw.svg"><h4>Switch/Switch 2</h4></button>
+<button class="btn shine" onclick="filterSelection('sm')"><img src="sprites/sm.svg"><h4>PC</h4></button>
+<button class="btn shine" onclick="filterSelection('ds')"><img src="sprites/ds.svg"><h4>DS</h4></button>
+<button class="btn shine" onclick="filterSelection('st')"><img src="sprites/st.svg"><h4>Stadia</h4></button>
+<button class="btn shine" onclick="filterSelection('ad')"><img src="sprites/ad.svg"><h4>Mobile</h4></button>
+<br>
+<button class="btn shine" onclick="filterSelection('E')"><h4>★★★</h4></button>
+<button class="btn shine" onclick="filterSelection('F')"><h4>★★★<i class="fa">&#xf123;</i></h4></button>
+<button class="btn shine" onclick="filterSelection('C')"><h4>★★★★</h4></button>
+<button class="btn shine" onclick="filterSelection('B')"><h4>★★★★<i class="fa">&#xf123;</i></h4></button>
+<button class="btn shine" onclick="filterSelection('A')"><h4>★★★★★</h4></button>
+</div>
+<div class=pk-sprite-box><img src="sprites/B2W2_Hilda.png" class="pk-sprite" id="Playing" alt=""></div>
+<h3>Playing</h3>
+<div class=pk-sprite-box><img src="sprites/BW_N.png" class="pk-sprite" alt=""></div>
+<div class="media-grid">
+<div class="mediabox filterDiv sm A"><img src="games/helltaker.webp" alt="Helltaker">
+<h4>Helltaker</h4><img src="sprites/sm.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: X<br>rage quit<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw C"><img src="games/za.jpg" alt="Pokémon Legends Z-A">
+<h4>Pokémon Legends Z-A</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Grinding for final boss<br>Rating: ★★★★☆</p></div></div>
+<div class="mediabox filterDiv sw A"><img src="games/arceus.jpg" alt="Pokémon Legends Arceus">
+<h4>Pokémon Legends Arceus</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: 2 gender variations & Arceus until living dex is complete<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw B"><img src="games/botw.jpg" alt="Breath of the Wild">
+<h4>Breath of the Wild</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Ruta and Rudania beaten, Windblight Ganon and Van Medoh left<br>Rating: ★★★★<i class="fa">&#xf123;</i></p></div></div>
+<div class="mediabox filterDiv sw A"><img src="games/acnh.jpg" alt="Animal Crossing: New Horizons"><h4>Animal Crossing: New Horizons</h4><img src="sprites/sw.svg" class="game-icon"><div class="pop-up"><p><br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw B"><img src="games/ssbu.jpg" alt="Super Smash Bros. Ultimate">
+<h4>Super Smash Bros. Ultimate</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Dark World Dracula fight<br>Rating: ★★★★<i class="fa">&#xf123;</i></p></div></div>
+<div class="mediabox filterDiv ds A"><img src="games/pokemon-white.jpg" alt="Pokémon White"><h4>Pokémon White</h4><img src="sprites/ds.svg" class="game-icon" style="border-radius:revert">
+<div class="pop-up"><p><br>Progress: Elite Four<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw C"><img src="games/mario-kart8.jpg" alt="Mario Kart 8 Deluxe"><h4>Mario Kart 8 Deluxe</h4><img src="sprites/sw.svg" class="game-icon"><div class="pop-up"><p><br>Rating: ★★★★☆</p></div></div>
+<div class="mediabox filterDiv sw ad C"><img src="games/pokemon-champions.jpg" alt="Pokémon Champions"><h4>Pokémon Champions</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/ad.svg" class="game-icon">
+<div class="pop-up"><p><br>Rating: ★★★★☆</p></div></div>
+<div class="mediabox filterDiv sw C"><img src="games/pokopia.jpg" alt="Pokémon Pokopia"><h4>Pokémon Pokopia</h4><img src="sprites/sw.svg" class="game-icon"><div class="pop-up"><p><br>Progress: Bleak Beach<br>Rating: ★★★★☆</p></div></div>
+</div>
+<div class=pk-sprite-box><img src="sprites/B2W2_Emmet.png" class="pk-sprite" id="Played" alt=""></div>
+<h3>Played</h3>
+<div class=pk-sprite-box><img src="sprites/B2W2_Ingo.png" class="pk-sprite" alt=""></div>
+<div class="media-grid">
+<div class="mediabox filterDiv sw st B"><img src="games/steamworld-dig.jpg" alt="Steamworld Dig"><h4>Steamworld Dig</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/st.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: 100% completion on both systems<br>Rating: ★★★★<i class="fa">&#xf123;</i></p></div></div>
+<div class="mediabox filterDiv sw st A"><img src="games/steamworld-dig2.jpg" alt="Steamworld Dig 2"><h4>Steamworld Dig 2</h4>
+<img src="sprites/sw.svg" class="game-icon"><img src="sprites/st.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: 100% completion (except trials) on both systems<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw st B"><img src="games/steamworld-heist.jpg" alt="Steamworld Heist"><h4>Steamworld Heist</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/st.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: 100% completion<br>Rating: ★★★★<i class="fa">&#xf123;</i></p></div></div>
+<div class="mediabox filterDiv st A"><img src="games/tomb-raider.jpg" alt="Tomb Raider (2013)"><h4>Tomb Raider (2013)</h4><img src="sprites/st.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: 100% completion<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw A"><img src="games/puyo-puyo-tsuu.jpg" alt="Puyo Puyo Tsuu"><h4>Puyo Puyo Tsuu</h4>
+<img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: 100% completion<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw A"><img src="games/sf2.jpg" alt="Street Fighter 2">
+<h4>Street Fighter II</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Completed as Guile<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw C"><img src="games/sfa.jpg" alt="Street Fighter Alpha"><h4>Street Fighter Alpha</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Completed as Sagat<br>Rating: ★★★★☆</p></div></div>
+<div class="mediabox filterDiv st F"><img src="games/samurai-showdown.jpg" alt="Samurai Showdown">
+<h4>Samurai Showdown</h4><img src="sprites/st.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Completed as Earthquake<br>Rating: ★★★<i class="fa">&#xf123;</i>☆</p></div></div>
+<div class="mediabox filterDiv sw C"><img src="games/wolfenstein2.jpg" alt="Wolfenstein: The New Colossus">
+<h4>Wolfenstein: The New Colossus</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: Main game completed<br>Rating: ★★★★☆</p></div></div>
+<div class="mediabox filterDiv sw A"><img src="games/splatoon-raiders.jpg" alt="Splatoon Raiders"><h4>Splatoon Raiders</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: All relics acquired<br>Rating: ★★★★★</p></div></div>
+<div class="mediabox filterDiv sw C"><img src="games/strive.jpg" alt="Guilty Gear Strive">
+<h4>Guilty Gear Strive</h4><img src="sprites/sw.svg" class="game-icon">
+<div class="pop-up"><p><br>Progress: completed as May and Brigdet<br>Rating: ★★★★☆</p></div></div>
+</div>
+<div class=pk-sprite-box><img src="sprites/sightseerf.png" class="pk-sprite" id="Backlog" alt=""></div>
+<h3>Backlog</h3>
+<div class=pk-sprite-box><img src="sprites/sightseer.png" class="pk-sprite" alt=""></div>
+<div class="media-grid">
+<div class="mediabox filterDiv sw"><img src="games/kirby3.jpg" alt="Kirby's Dream Land 3"><h4>Kirby's Dream Land 3</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/pepper-grinder.jpg" alt="Pepper Grinder"><h4>Pepper Grinder</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/signalis.jpg" alt="Signalis"><h4>Signalis</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/mechanicus.jpg" alt="Warhammer 40k: Mechanicus"><h4>Warhammer 40k: Mechanicus</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/lttp.jpg" alt="The Lengend of Zelda: A Link to the Past"><h4>Link to the Past</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/super-metroid.jpg" alt="Super Metroid"><h4>Super Metroid</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv ad"><img src="games/project-sekai.jpg" alt="Hatsune Miku: Colorful Stage!"><h4>Hatsune Miku: Colorful Stage!</h4><img src="sprites/ad.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/prime4.jpg" alt="Metroid Prime 4"><h4>Metroid Prime 4</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/steamworld-build.jpg" alt="Steamworld: Build"><h4>Steamworld: Build</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/sonic-origins.jpg" alt="Sonic Origins"><h4>Sonic Origins</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/doom.jpg" alt="DOOM (1993)"><h4>DOOM (1993)</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/doom-2016.jpg" alt="DOOM (2016)"><h4>DOOM (2016)</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv ad"><img src="games/feh.jpg" alt="Fire Emblem Heros" title="Progress: Book Five"><h4>Fire Emblem Heros</h4><img src="sprites/ad.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/steamworld-heist2.jpg" alt="Steamworld Heist 2"><h4>Steamworld Heist 2</h4><img src="sprites/sw.svg" class="game-icon"></div>
+</div>
+<div class=pk-sprite-box><img src="sprites/miku-fairy.png" class="pk-sprite" id="Wishlist" alt=""></div>
+<h3>Wishlist</h3>
+<div class=pk-sprite-box><img src="sprites/miku-psychic.png" class="pk-sprite" alt=""></div>
+<div class="media-grid">
+<div class="mediabox filterDiv sw"><img src="games/mega-man-x.jpg" alt="Mega Man X"><h4>Mega Man X</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/jojos.jpg" alt="Jojo's Bizzare Adventure"><h4>Jojo's Bizzare Adventure</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/mvc.jpg" alt="Marvel Vs. Capcom"><h4>Marvel Vs. Capcom</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/minish-cap.jpg" alt="The Legend of Zelda: The Minsh Cap"><h4>The Minsh Cap</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/baldurs-gate3.jpg" alt="Baldur's Gate 3"><h4>Baldur's Gate 3</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/metroid-dread.jpg" alt="Metroid Dread"><h4>Metroid Dread</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/final-fight.jpg" alt="Final Fight"><h4>Final Fight</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/ultrakill.jpg" alt="ULTRAKILL"><h4>ULTRAKILL</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/sf6.jpg" alt="Street Fighter 6"><h4>Street Fighter 6</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/super-mario-world.jpg" alt="Super Mario World"><h4>Super Mario World</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv"><img src="games/metal-gear-solid.jpg" alt="Metal Gear Solid"><h4>Metal Gear Solid</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/xenoblade.jpg" alt="Xenoblade"><h4>Xenoblade</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/fe3h.jpg" alt="Fire Emblem: Three Houses"><h4>Fire Emblem: Three Houses</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/splatoon3.jpg" alt="Splatoon 3"><h4>Splatoon 3</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/kirby-forgotten-land.jpg" alt="Kirby and the Forgotten Land"><h4>Kirby and the Forgotten Land</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/cyberpunk.jpg" alt="Cyberpunk: 2077"><h4>Cyberpunk: 2077</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/air-riders.jpg" alt="Kirby Air Riders"><h4>Kirby Air Riders</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv"><img src="games/bloodborne.jpg" alt="Bloodborne"><h4>Bloodborne</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/celeste.jpg" alt="Celeste"><h4>Celeste</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/dispatch.jpg" alt="Dispatch"><h4>Dispatch</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/doom-eternal.jpg" alt="DOOM Eternal"><h4>DOOM Eternal</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/hades.jpg" alt="Hades"><h4>Hades</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/hades2.jpg" alt="Hades 2"><h4>Hades 2</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/hollow-knight.jpg" alt="Hollow Knight"><h4>Hollow Knight</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/jedi-fallen-order.jpg" alt="Jedi: Fallen Order"><h4>Jedi: Fallen Order</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/nier-automata.jpg" alt="Nier: Automata"><h4>Nier: Automata</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sm"><img src="games/new-vegas.jpg" alt="Fallout: New Vegas"><h4>Fallout: New Vegas</h4><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/tomb-raider-rise.jpg" alt="Rise of the Tomb Raider"><h4>Rise of the Tomb Raider</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/tomb-raider-shadow.jpg" alt="Shadow of the Tomb Raider"><h4>Shadow of the Tomb Raider</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/silksong.jpg" alt="Silksong"><h4>Silksong</h4><img src="sprites/sw.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw sm"><img src="games/undertale.jpg" alt="Undertale"><h4>Undertale</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw sm"><img src="games/persona-3.jpg" alt="Persona 3"><h4>Persona 3</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw sm"><img src="games/persona-5.jpg" alt="Persona 5"><h4>Persona 5</h4><img src="sprites/sw.svg" class="game-icon"><img src="sprites/sm.svg" class="game-icon"></div>
+<div class="mediabox filterDiv sw"><img src="games/wolfenstein.jpg" alt="Wolfenstein: The New Order"><h4>Wolfenstein: The New Order</h4><img src="sprites/sw.svg" class="game-icon"></div>
+</div>
+</main>
+ <div id="sidebar2">
+<!--# include file="outlinks.html" -->
+<hr>
+<p class="shine">Recently Played</p>
+<div style="padding:10px;"><ws-widget type="steam-tools" iid="33077" embed="script"></ws-widget></div>
+<img style='vertical-align:middle;' src='sprites/fairy.png' alt=""> <b>Julie</b> is a <a href="https://seafare.neocities.org/cliques">master</a> of the <span style='color:#F07AB5;'>f</span><span style='color:#EE6DB6;'>a</span><span style='color:#EC61B7;'>i</span><span style='color:#EB54B8;'>r</span><span style='color:#E948B9;'>y</span> type! <img style='vertical-align:middle;' src='sprites/fairy.png' alt="">
+<a href="https://www.pokecharms.com/trainercards/cmk1uo26m000cij04cvzmuwep/20ba7204-013c-4d6f-9218-5e9eb38d3191" target="_blank">
+<img src="sprites/Nadia-card-2026-01-06.png" style="width:90%" Alt="Trainer Card"></a>
+<br><img src="sprites/Dive_Ball.png" alt=""> My <a href="https://emocowboy.neocities.org/?emo=/home/cliques" target="_blank">favorite</a> Pok&eacute;mon is Oshawott <img src="sprites/Dive_Ball.png" alt=""><br>
+<a href="https://fan.lysandre.me/starters"><img src="sprites/fposha.gif" title="My First Partner! ♥ Oshawott" alt="my First Partner Pokémon clique>"></a>
+<a href="https://mirage-island.neocities.org/quiz.html"><img src="https://mirage-island.neocities.org/results/swablu.gif" alt="Swablu" title="You're logical and orderly. Though you are shy and tend to hide away, you have no dislike for other people and are willing to lend a hand if needed."></a>
+<a href="https://noseclub.bluwiikoon.art/scrunklymon.shtml" target="_blank"><img src="sprites/leafeon.png" style="height:50px"></a>
+<a href="https://noseclub.bluwiikoon.art/scrunklymon.shtml" target="_blank"><img src="sprites/ponyta-g.png" style="height:50px"></a>
+<a href="https://noseclub.bluwiikoon.art/scrunklymon.shtml" target="_blank"><img src="sprites/skiddo.png" style="height:50px"></a>
+<a href="https://noseclub.bluwiikoon.art/scrunklymon.shtml" target="_blank"><img src="sprites/wailord.png" style="height:50px"></a>
+<br>
+<a href="http://n.shinshoku.net" target="_blank"><img src="sprites/n-fanlisting.gif" alt="N fanlisting"></a><br>
+<a href="https://trashguts.com/pokefan/" target="_blank"><img src="sprites/dewott.gif" alt="Dewott fan"></a>
+<a href="https://trashguts.com/pokefan/" target="_blank"><img src="sprites/stoutland.gif" alt="Stoutland fan"></a>
+<a href="https://trashguts.com/pokefan/" target="_blank"><img src="sprites/groudon.gif" alt="Groudon fan"></a>
+<a href="https://trashguts.com/pokefan/" target="_blank"><img src="sprites/gardevoir.gif" alt="Gardevoir fan"></a>
+<a href="https://trashguts.com/pokefan/" target="_blank"><img src="sprites/mawile.gif" alt=" Mawile fan"></a>
+<br>
+<a href="https://icirr.us/balls" target="_blank" style="font-family:Lexend Deca;color:#607fe4">man, i love balls<img src="sprites/dive.png" alt="Dive ball" style="vertical-align:baseline; image-rendering: pixelated;"></a><br>
+<a href="https://swiftyshq.neocities.org/fun/quiz/eon"><img src="https://swiftyshq.neocities.org/img/quiz/eon/vee8.png" alt="sylveon" title="timid and extroverted, your unpredictable and anxious nature gives you a sense of humor" style="width:70%"></a><br>
+<a href="https://sephiria.com/gifts/claim" target="_blank"><img src="sprites/OddishAncientOrigins1.jpg" alt="Ancient Origins//Oddish" title="Oddish Ancient Origins" style="height:250px"></a>
+<a href="https://sephiria.com/gifts/claim" target="_blank"><img src="sprites/GolurkAncientOrigins35.jpg" alt="Ancient Origins//Golurk" title="Golurk Ancient Origins" style="height:250px"></a>
+<a href="https://sephiria.com/gifts/claim" target="_blank"><img src="sprites/NFatesCollide105.jpg" alt="N Fates Collide" title="Fates Collide//N" style="height:250px"></a><br>
+<a href="https://joroki.neocities.org/cliques" target="_blank"> This site is <img src="sprites/acpc-cute.png" alt="Cute"></a>
+<a href="https://ac.kuchiki.net/" target="new">
+<img src="sprites/skye.gif" alt="pixel friends, an Animal Crossing web clique"><img src="sprites/agnes.gif" alt=""><img src="sprites/antonio.gif" alt="pixel friends, an Animal Crossing web clique"><img src="sprites/hornsby.gif" alt="pixel friends, an Animal Crossing web clique"><img src="sprites/snowman.gif" alt="pixel friends, an Animal Crossing web clique"></a><img src="sprites/Judy.png">
+<hr>
+<p class="shine">Pokémon Teams</p>
+<div class="parent">
+<div class="div1"><img src="sprites/harmony.png" title="Sylvia"></div>
+<div clas="div2">
+<h4>Pokémon Legends Z-A</h4><br>
+<span class="picon" style="background-position:-120px -750px;" title="Mawrie (Mawile)"></span>
+<span class="picon" style="background-position:-320px -1230px;" title="Emboar"></span>
+<span class="picon" style="background-position:-0px -1650px;" title="Diggersby"></span>
+<span class="picon" style="background-position:-40px -450px;" title="Ampharos"></span>
+<span class="picon" style="background-position:-0px -1290px;" title="Simipour"></span>
+<span class="picon" style="background-position:-120px -1740px;" title="Aurorus"></span>
+<p style="font-size:1rem;margin:10px 0;display:inline-block;">Former members</p>
+<span class="picon" style="background-position:-40px -1680px;" title="Gogoat"></span>
+</div>
+<div class="div3"><img src="sprites/akari.png" title="Juliette"></div>
+<div class="div4">
+<h4>Pokémon Legends Arceus</h4><br>
+<span class="picon" style="background-position:-400px -1230px" title="Dewott"></span>
+<span class="picon" style="background-position:-80px -990px" title="Staraptor"></span>
+<span class="picon" style="background-position:-360px -990px" title="Luxray"></span>
+<span class="picon" style="background-position:-440px -1020px" title="Floatzel"></span> 
+<span class="picon" style="background-position:-240px -690px" title="Gardevoir"></span>
+<span class="picon" style="background-position:-320px -1170px" title="Probopass"></span><br>
+<p style="font-size:1rem;margin:10px 0;display:inline-block;">Former members</p>
+<span class="picon" style="background-position:-240px -990px" title="Kricketune"></span>
+<span class="picon" style="background-position:-200px -660px;" title="Dustox"></span>	
+</div>	
+<div class="div5"><img src="sprites/hilda.png" title="Nadia"></div>	
+<div class="div6">
+<h4>Pokémon White</h4><br>
+<span class="picon" style="background-position:-400px -1230px" title="Dewott"></span>
+<span class="picon" style="background-position:-160px -1260px" title="Jayjay (Stoutland)"></span>
+<span class="picon" style="background-position:-440px -1440px" title="Minipete (Emolga)"></span>
+<span class="picon" style="background-position:-240px -1320px" title="Bill bob (Conkeldurr)"></span>
+<span class="picon" style="background-position:-440px -1530px" title="Golurk"></span>
+<span class="picon" style="background-position:-80px -1440px" title="Deux (Duosion)"></span><br>
+<p style="font-size:1rem;margin:10px 0;display:inline-block;">Former members</p>
+<span class="picon" style="background-position:-200px -1320px" title=" Bobbie (Gurdurr)"></span>
+<span class="picon" style="background-position:-360px -1350px" title="Peony (Lilligant)"></span>
+<span class="picon" style="background-position:-360px -1290px" title="Rocky (Boldore)"></span> 
+</div>
+<div class="div7"><img src="sprites/becca.png" title="Juliette"></div>
+<div class="div8">
+<h4>Pokémon Champions</h4><br>
+<span class="picon" style="background-position:-0px -3360px" title="Mega Gardevoir"></span>
+<span class="picon" style="background-position:-280px -2040px" title="Corviknight"></span>
+<span class="picon" style="background-position:-40px -1740px" title="Tyrantrum"></span>
+<span class="picon" style="background-position:-0px -1950px" title="Drampa"></span>
+<span class="picon" style="background-position:-400px -1920px" title="Mimikyu"></span>
+<span class="picon" style="background-position:-200px -3120px" title="Hisuian Decidueye"></span>
+</div>
+</div>
+<hr>
+<img src="sprites/Aigis-running.webp" alt="">
+<hr>
+</div>
+<div id="sidebar1">
+<!--# include file="navbar.html" --> 
+<a href="https://tamanotchi.world/28156c"><img src="https://tamanotchi.world/i2/28156" alt="It's tamaNOTchi! Click to feed!"></a>
+<a href="https://bungle.online/clique"><img src="Angel.png" alt="Angel resting upon a computer"></a>
+<img src="sakura-card-captor.gif" id=sakura alt="">
+<hr>
+<div class="scroll-box" tabindex="0">
+<iframe class="MS-DOS" src="https://archive.org/embed/The_Ultimate_Doom" title="The_Ultimate_Doom"></iframe>
+<iframe class="MS-DOS" src="https://archive.org/embed/hulkcd_202201" title="Space Hulk" ></iframe>
+<iframe class="MS-DOS" src="https://archive.org/embed/TETRIS_PCJR" title="Tetris PCJR"></iframe>
+</div>
+<hr>
+<p class="shine">Mains</p>
+<div id="mains">
+<h4>Street Fighter II</h4>
+<img src="sprites/Guile-sf2-portrait.webp" alt="Guile" title="Guile"><br>
+<h4>Street Fighter Alpha</h4>
+<img src="sprites/Sagat-SFA-Icon.webp" alt="Sagat" title="Sagat"><br>
+<h4>Street Fighter III: 3rd Strike</h4>
+<img src="sprites/remy.png" alt="Remy" title="Remy">
+<h4>Super Smash Bros. Ultimate</h4>
+<img src="sprites/zelda.png" alt="Princess Zelda" title="Princess Zelda"><br>
+<h4>Guilty Gear Strive</h4>
+<img src="sprites/May_GGST.png" alt="May" title="May">
+<img src="sprites/Bridget_GGST.webp" alt="Bridget" title="Bridget"><br>
+<h4>Samurai Showdown</h4>
+<img src="sprites/earthquake.webp" alt="Earthquake" title="Earthquake">
+</div>
+<hr>
+<div id='FGC-RING'>
+<script type="text/javascript" src="https://fgc-webring.nekoweb.org/ring/onionring-variables.js"></script>
+<script type="text/javascript" src="https://fgc-webring.nekoweb.org/ring/onionring-widget.js"></script>
+</div>
+<div id="dsring">
+<script type="text/javascript" src="https://dsring.neocities.org/dswidget/onionring-variables.js"></script>
+<script type="text/javascript" src="https://dsring.neocities.org/dswidget/onionring-widget.js"></script>
+</div>
+<div id='gfdkris'> 
+<script type="text/javascript" src="https://fabstarotcorner.neocities.org/webring/onionring-variables.js"></script>
+<script type="text/javascript" src="https://fabstarotcorner.neocities.org/webring/onionring-widget.js"></script>
+</div>
+<div id='trr'>
+<script type="text/javascript" src="https://strawberrynose.neocities.org/webring/onionring-variables.js"></script>
+<script type="text/javascript" src="https://strawberrynose.neocities.org/webring/onionring-widget-basic.js"></script>
+</div>
+<div id='gamer-ring'>
+<script type="text/javascript" src="https://gamerring.neocities.org/js/variables.js"></script>
+<script type="text/javascript" src="https://gamerring.neocities.org/js/widget-minimal.js"></script>
+</div>
+<hr>
+<img src="sprites/testament.gif" alt="">
+<hr>
+</div>
+<!--# include file="footer.html" -->
+</div></div>
+<script>
+filterSelection("all")
+function filterSelection(c) {
+  var x, i;
+  x = document.getElementsByClassName("filterDiv");
+  if (c == "all") c = "";
+  for (i = 0; i < x.length; i++) {
+    w3RemoveClass(x[i], "show");
+    if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
+  }
+}
+
+function w3AddClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    if (arr1.indexOf(arr2[i]) == -1) {element.className += " " + arr2[i];}
+  }
+}
+
+function w3RemoveClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    while (arr1.indexOf(arr2[i]) > -1) {
+      arr1.splice(arr1.indexOf(arr2[i]), 1);     
+    }
+  }
+  element.className = arr1.join(" ");
+}
+
+// Add active class to the current button (highlight it)
+var btnContainer = document.getElementById("myBtnContainer");
+var btns = btnContainer.getElementsByClassName("btn");
+for (var i = 0; i < btns.length; i++) {
+  btns[i].addEventListener("click", function(){
+    var current = document.getElementsByClassName("active");
+    current[0].className = current[0].className.replace(" active", "");
+    this.className += " active";
+  });
+}
+</script>
+</body>
+</html>
