@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <script src="/.nekoweb-api/static/site.js" defer></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" type="text/css" href="art.css">
+        <link rel="shortcut icon" href="https://witch-of-starlight.neocities.org/Keke.webp">
+        <link href="https://db.onlinewebfonts.com/c/a9c6777d48838dcd700a2de8029b2429?family=Rudelsberg" rel="stylesheet">
+        <title>Art</title>
+        <style>
+            #overlay {
+                position: fixed;
+                display: none;
+                width: 100%;
+                height: 100%;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: rgba(0,0,0,0.5);
+                z-index: 2;
+            }
+
+            #loader {
+                background: pink url("https://samherbert.net/svg-loaders/svg-loaders/spinning-circles.svg") no-repeat center;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                display: flex;
+                position: fixed;
+                height: 100vh;
+                left: 0;
+                top: 0;
+                z-index: 9999;
+            }
+
+            .loadtext {
+                position: absolute;
+                top: 52%;
+                font-weight: bold;
+                font-size: 24px
+            }
+        </style>
+        <script src="loader.js" defer></script>
+        <script src="art.js" defer></script>
+    </head>
+    <body onload="loader()" style="background-color:ghostwhite">
+        <div id="loader">
+            <p class="loadtext">Please Wait Warmly!</p>
+        </div>
+        <div style="display:none;" id="loaderdiv">
+            <h1 style="text-align:center">Art</h1>
+            <h2 style="position: absolute;top: 10px;right:20px;">
+           <div class="hover"><a href="https://witch-of-starlight.nekoweb.org/">Return?</a></div>
+            </h2>
+            <div id="myBtnContainer">
+                <button class="btn activeID" onclick="filterSelection('lobby')">Lobby</button>
+                <button class="btn" onclick="filterSelection('Room-1')">Room 1</button>
+                <button class="btn" onclick="filterSelection('Room-2')">Room 2</button>
+                <button class="btn" onclick="filterSelection('Room-3')">Room 3</button>
+                <button class="btn" onclick="filterSelection('Room-4')">Room 4</button>
+                <button class="btn" onclick="filterSelection('Room-5')">Room 5</button>
+            </div>
+            <br>
+            <div class="filterDiv show lobby" style="text-align:center;font-size:20px">Welcome to my Art Gallery! Visit the different rooms to view some of my favorite artworks.</div>
+            <div class="row">
+                <!-- Room 1 -->
+                <div class="column filterDiv Room-1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ondine_%28Waterhouse%29.jpg/960px-Ondine_%28Waterhouse%29.jpg" onclick="openModal();currentSlide(1)" class="hover-shadow cursor" alt="Undine (1872) by John William Waterhouse"></div>
+                <div class="column filterDiv Room-1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Circe_Invidiosa_-_John_William_Waterhouse.jpg/500px-Circe_Invidiosa_-_John_William_Waterhouse.jpg" onclick="openModal();currentSlide(10)" class="hover-shadow cursor" alt="Circe Invidiosa (1892) by John William Waterhouse"></div>
+                <div class="column filterDiv Room-1"><img src="https://upload.wikimedia.org/wikipedia/commons/5/50/John_William_Waterhouse_-_Boreas_%281903%29.jpg" onclick="openModal();currentSlide(3)" class="hover-shadow cursor" alt="Boreas (1903) by John William Waterhouse"></div>
+                <div class="column filterDiv Room-1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/John_William_Waterhouse_-_I_am_half-sick_of_shadows%2C_said_the_lady_of_shalott.JPG/960px-John_William_Waterhouse_-_I_am_half-sick_of_shadows%2C_said_the_lady_of_shalott.JPG" onclick="openModal();currentSlide(4)" class="hover-shadow cursor" alt="I am Half-Sick of Shadows, said the Lady of Shalott (1915) by John William Waterhouse"></div>
+                <div class="column filterDiv Room-1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg/1280px-John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg" onclick="openModal();currentSlide(5)" class="hover-shadow cursor" alt="The Lady of Shalott (1888) by John William Waterhouse"></div>
+                <div class="column filterDiv Room-1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/John_William_Waterhouse_-_La_Belle_Dame_sans_Merci_%281893%29.jpg/960px-John_William_Waterhouse_-_La_Belle_Dame_sans_Merci_%281893%29.jpg" onclick="openModal();currentSlide(6)" class="hover-shadow cursor" alt="La Belle Dame Sans Merci (1893) by John William Waterhouse"></div>
+                <div class="column filterDiv Room-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/John_William_Waterhouse_-_Ophelia_%281894%29.jpg/500px-John_William_Waterhouse_-_Ophelia_%281894%29.jpg" onclick="openModal();currentSlide(7)" class="hover-shadow cursor" alt="Ophelia (1894) by John William Waterhouse">
+                </div>
+                <div class="column filterDiv Room-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg" onclick="openModal();currentSlide(8)" class="hover-shadow cursor" alt="Ophelia (1852) by John Everett Millais">
+                </div>
+                <div class="column filterDiv Room-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Dante_Gabriel_Rossetti_-_Self-portrait%2C_1847.jpg/960px-Dante_Gabriel_Rossetti_-_Self-portrait%2C_1847.jpg" onclick="openModal();currentSlide(9)" class="hover-shadow cursor" alt="Self-portrait (1847) by Dante Gabriel Rossetti">
+                </div>
+                <div class="column filterDiv Room-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Dante_Gabriel_Rossetti_-_Proserpine.JPG" onclick="openModal();currentSlide(10)" class="hover-shadow cursor" alt="Proserpine (1874) by Dante Gabriel Rossetti">
+                </div>
+                <div class="column filterDiv Room-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Love%27s_Shadow_-_Anthony_Frederick_Augustus_Sandys.jpg/960px-Love%27s_Shadow_-_Anthony_Frederick_Augustus_Sandys.jpg" onclick="openModal();currentSlide(11)" class="hover-shadow cursor" alt="Love's Shadow (1867) by Frederick Sandys">
+                </div>
+                <div class="column filterDiv Room-1">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Edward_Burne-Jones_-_The_Merciful_Knight.jpg/960px-Edward_Burne-Jones_-_The_Merciful_Knight.jpg" onclick="openModal();currentSlide(12)" class="hover-shadow cursor" alt="The Merciful Knight (1863) by Edward Burne-Jones">
+                </div>
+                <!-- Room 2 -->
+                <div class="column filterDiv Room-2 nouveau">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg" onclick="openModal();currentSlide(13)" class="hover-shadow cursor" alt="The Kiss (c. 1907-1908) by Gustav Klimt">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg" onclick="openModal();currentSlide(14)" class="hover-shadow cursor" alt="The Cyclops (c. 1914) by Odilon Redon">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/The_Apparition%2C_Gustave_Moreau_1876.jpg" onclick="openModal();currentSlide(15)" class="hover-shadow cursor" alt="The Apparition (1876) by Gustave Moreau">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Arnold_Boecklin-fiedelnder_Tod.jpg" onclick="openModal();currentSlide(16)" class="hover-shadow cursor" alt="Self-portrait with Death Playing the Fiddle (1872) by Arnold Böcklin">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie%2C_Berlin%29.jpg" onclick="openModal();currentSlide(17)" class="hover-shadow cursor" alt="Isle of the Dead (1883) by Arnold Böcklin">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Akseli_Gallen-Kallela_-_The_Lovers.jpg" onclick="openModal();currentSlide(18)" class="hover-shadow cursor" alt="The Lovers (c. 1906–1917) by Akseli Gallen-Kallela">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Apocalypse_vasnetsov.jpg/960px-Apocalypse_vasnetsov.jpg" onclick="openModal();currentSlide(19)" class="hover-shadow cursor" alt="Four Horsemen of the Apocalypse (1887) by Viktor Vasnetsov">
+                </div>
+                <div class="column filterDiv Room-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/TheKnightAtTheCrossroads.jpg/1920px-TheKnightAtTheCrossroads.jpg" onclick="openModal();currentSlide(20)" class="hover-shadow cursor" alt="The Knight at the Crossroads (1878) by Viktor Vasnetsov">
+                </div>
+                <!-- Room 3 -->
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Otto_Eckmann_-_Jugend_Nr._14%2C_1896.jpg" onclick="openModal();currentSlide(21)" class="hover-shadow cursor" alt="Jugend No. 14 (1896) by Otto Eckmann">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt.jpg" onclick="openModal();currentSlide(22)" class="hover-shadow cursor" alt="The Lady of the Camellias (1896) by Alphonse Mucha">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Alfons_Mucha_-_Medea.jpg" onclick="openModal();currentSlide(23)" class="hover-shadow cursor" alt="Medea (1898) by Alphonse Mucha">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Alfons_Mucha_-_1899_-_Hamlet.jpg" onclick="openModal();currentSlide(34)" class="hover-shadow cursor" alt="Hamlet (1899) by Alphonse Mucha">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Apotheosis_of_the_Slavs_history_-_Alfons_Mucha.jpg" onclick="openModal();currentSlide(25)" class="hover-shadow cursor" alt="Apotheosis of the Slavs (1926) by Alphone Mucha">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Vincent_van_Gogh_Starry_Night.jpg" onclick="openModal();currentSlide(26)" class="hover-shadow cursor" alt="The Starry Night (1889) by Vincent Van Gogh">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg" onclick="openModal();currentSlide(27)" class="hover-shadow cursor" alt="Starry Night Over the Rhône (1888) by Vincent Van Gogh">
+                </div>
+                <div class="column filterDiv Room-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/GUSTAVE_CAILLEBOTTE_1848_-_1894_LE_PARC_MONCEAU.jpg" onclick="openModal();currentSlide(28)" class="hover-shadow cursor" alt="Le Parc Montceau (1877) by Gustave Caillebotte">
+                </div>
+                <!-- Room 4 -->
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Europe_a_Prophecy%2C_copy_D%2C_object_1_%28Bentley_1%2C_Erdman_i%2C_Keynes_i%29_British_Museum.jpg/960px-Europe_a_Prophecy%2C_copy_D%2C_object_1_%28Bentley_1%2C_Erdman_i%2C_Keynes_i%29_British_Museum.jpg" onclick="openModal();currentSlide(29)" class="hover-shadow cursor" alt="The Ancient of Days (1794) by William Blake">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Blake_Dante_Hell_V.jpg" onclick="openModal();currentSlide(30)" class="hover-shadow cursor" alt="The Circle of the Lustful: Francesca da Rimini (‘The Whirlwind of Lovers’) (c. 1824-1827) William Blake">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/John_Bauer_1915.jpg" onclick="openModal();currentSlide(31)" class="hover-shadow cursor" alt="&quot;Look at them,&quot; troll mother said. &quot;Look at my sons! You won't find more beautiful trolls on this side of the moon.&quot;">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Kittelsen_-_N%C3%B8kken_%28Nasjonalmuseet%292.jpg" onclick="openModal();currentSlide(32)" class="hover-shadow cursor" alt="Nøkken (1904) by Theodor Kittelsen">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Siegfried_and_the_Twilight_of_the_Gods_p_110.jpg" onclick="openModal();currentSlide(33)" class="hover-shadow cursor" alt="Siegfried leaving Brünnhilde by Arthur Rackham<">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Rhinegold_and_the_Valkyries_p_072.jpg" onclick="openModal();currentSlide(34)" class="hover-shadow cursor" alt="Rhinemaidens (1910) by Arthur Rackham">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg" onclick="openModal();currentSlide(35)" class="hover-shadow cursor" alt="The Lament for Icarus (1898) by Herbert James Draper">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Ilya_Repin_-_Sadko_-_Google_Art_Project_levels_adjustment_2.jpg" onclick="openModal();currentSlide(36)" class="hover-shadow cursor" alt="Sadko (1876) by Illya Repin">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg" onclick="openModal();currentSlide(37)" class="hover-shadow cursor" alt="Ivan the Terrible and His Son Ivan (1885) by Illya Repin">
+                </div>
+                <div class="column filterDiv Room-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Konstantin_Savitskiy_Inok_1897.jpg" onclick="openModal();currentSlide(38)" class="hover-shadow cursor" alt="Inok (1897) by Konstantin Savitskiy">
+                </div>
+                <!-- Room 5-->
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Albert_Lynch_-_Jeanne_d%27Arc.jpg" onclick="openModal();currentSlide(39)" class="hover-shadow cursor" alt="Jeanne d'Arc (1903) by Albert Lynch">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg" onclick="openModal();currentSlide(40)" class="hover-shadow cursor" alt="Girl with a Pearl Earring (c. 1665) by Johannes Vermeer">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/960px-Sandro_Botticelli_083.jpg" onclick="openModal();currentSlide(41)" class="hover-shadow cursor" alt="Probable self-portrait, in Adoration of the Magi (1475) by Sandro Botticelli">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_-_Google_Art_Project.jpg/960px-Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_-_Google_Art_Project.jpg" onclick="openModal();currentSlide(14)" class="hover-shadow cursor" alt="Idealised Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph) (c. 1480–1485) by Sandro Botticelli">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/The_Denial_of_Saint_Peter-Caravaggio_%281610%29.jpg/1280px-The_Denial_of_Saint_Peter-Caravaggio_%281610%29.jpg" onclick="openModal();currentSlide(42)" class="hover-shadow cursor" alt="The Denial of Saint Peter (1610) by Caravaggio">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/500px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg" onclick="openModal();currentSlide(43)" class="hover-shadow cursor" alt="Saturn Devouring His Son (c. 1820–1823) by Francisco Goya">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Joseph_Mallord_William_Turner_auto-retrato.jpg/960px-Joseph_Mallord_William_Turner_auto-retrato.jpg" onclick="openModal();currentSlide(44)" class="hover-shadow cursor" alt="Self-portrait (c. 1799) by Joseph Mallord William Turner">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Mallord_William_Turner_081.jpg" onclick="openModal();currentSlide(45)" class="hover-shadow cursor" alt="Snow Storm: Hannibal and his Army Crossing the Alps (1812) by Joseph Mallord William Turner">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Joseph_Wright_of_Derby_-_Vesuvius_in_Eruption%2C_with_a_View_over_the_Islands_in_the_Bay_of_Naples_-_Google_Art_Project.jpg/1280px-Joseph_Wright_of_Derby_-_Vesuvius_in_Eruption%2C_with_a_View_over_the_Islands_in_the_Bay_of_Naples_-_Google_Art_Project.jpg" onclick="openModal();currentSlide(56)" class="hover-shadow cursor" alt="Vesuvius in Eruption with a View over the Islands in the Bay of Naples (c.1776-1780) by Joseph Wright of Derby">
+                </div>
+                <div class="column filterDiv Room-5">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Joseph_Wright_of_Derby_-_Vesuvius_from_Posillipo_-_Google_Art_Project.jpg" onclick="openModal();currentSlide(47)" class="hover-shadow cursor" alt="Vesuvius from Posillipo by Moonlight (1774) by Joseph Wright of Derby">
+                </div>
+            </div>
+            <div id="myModal" class="modal">
+                <span class="close" onclick="closeModal()">×</span>
+                <div class="modal-content">
+                    <!-- Room 1 -->
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ondine_%28Waterhouse%29.jpg/960px-Ondine_%28Waterhouse%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Undine (1872)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Circe_Invidiosa_-_John_William_Waterhouse.jpg/500px-Circe_Invidiosa_-_John_William_Waterhouse.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Circe Invidiosa (1892)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/John_William_Waterhouse_-_Boreas_%281903%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Boreas (1903)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/John_William_Waterhouse_-_I_am_half-sick_of_shadows%2C_said_the_lady_of_shalott.JPG/960px-John_William_Waterhouse_-_I_am_half-sick_of_shadows%2C_said_the_lady_of_shalott.JPG" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">I am Half-Sick of Shadows, said the Lady of Shalott (1915)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg/1280px-John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Lady of Shalott (1888)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/John_William_Waterhouse_-_La_Belle_Dame_sans_Merci_%281893%29.jpg/960px-John_William_Waterhouse_-_La_Belle_Dame_sans_Merci_%281893%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">La Belle Dame Sans Merci (1893)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/John_William_Waterhouse_-_Ophelia_%281894%29.jpg/500px-John_William_Waterhouse_-_Ophelia_%281894%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Ophelia (1894)</p>
+                                    John William Waterhouse
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Ophelia (1852)</p>
+                                    John Everett Millais
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Dante_Gabriel_Rossetti_-_Self-portrait%2C_1847.jpg/960px-Dante_Gabriel_Rossetti_-_Self-portrait%2C_1847.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Self-portrait (1847)</p>
+                                    Dante Gabriel Rossetti
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Dante_Gabriel_Rossetti_-_Proserpine.JPG" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Proserpine (1874)</p>
+                                    Dante Gabriel Rossetti
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Love%27s_Shadow_-_Anthony_Frederick_Augustus_Sandys.jpg/960px-Love%27s_Shadow_-_Anthony_Frederick_Augustus_Sandys.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Love's Shadow (1867)</p>
+                                    Frederick Sandys
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Edward_Burne-Jones_-_The_Merciful_Knight.jpg/960px-Edward_Burne-Jones_-_The_Merciful_Knight.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Merciful Knight (1863)</p>
+                                    Edward Burne-Jones
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <!-- Room 2 -->
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Kiss (c. 1907-1908)</p>
+                                    Gustav Klimt
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Cyclops (c. 1914)</p>
+                                    Odilon Redon
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/The_Apparition%2C_Gustave_Moreau_1876.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Apparition (1876)</p>
+                                    Gustave Moreau
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Arnold_Boecklin-fiedelnder_Tod.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Self-portrait with Death Playing the Fiddle (1872)</p>
+                                    Arnold Böcklin
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie%2C_Berlin%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Isle of the Dead (1883)</p>
+                                    Arnold Böcklin
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Akseli_Gallen-Kallela_-_The_Lovers.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Lovers (c. 1906–1917)</p>
+                                    Akseli Gallen-Kallela
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Apocalypse_vasnetsov.jpg/960px-Apocalypse_vasnetsov.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Four Horsemen of the Apocalypse (1887)</p>
+                                    Viktor Vasnetsov
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/TheKnightAtTheCrossroads.jpg/1920px-TheKnightAtTheCrossroads.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Knight at the Crossroads (1878)</p>
+                                    Viktor Vasnetsov
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <!-- Room 3 -->
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Otto_Eckmann_-_Jugend_Nr._14%2C_1896.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Jugend No. 14 (1896)</p>
+                                    Otto Eckmann
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Lady of the Camellias (1896)</p>
+                                    Alphonse Mucha
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Alfons_Mucha_-_Medea.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Medea (1898)</p>
+                                    Alphonse Mucha
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Alfons_Mucha_-_1899_-_Hamlet.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Hamlet (1899)</p>
+                                    Alphonse Mucha
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Apotheosis_of_the_Slavs_history_-_Alfons_Mucha.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Apotheosis of the Slavs (1926)</p>
+                                    Alphonse Mucha
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Vincent_van_Gogh_Starry_Night.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Starry Night (1889)</p>
+                                    Vincent Van Gogh
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Starry Night Over the Rhône (1888)</p>
+                                    Vincent Van Gogh
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/GUSTAVE_CAILLEBOTTE_1848_-_1894_LE_PARC_MONCEAU.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Le Parc Montceau (1877)</p>
+                                    Gustave Caillebotte
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <!-- Room 4 -->
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Europe_a_Prophecy%2C_copy_D%2C_object_1_%28Bentley_1%2C_Erdman_i%2C_Keynes_i%29_British_Museum.jpg/960px-Europe_a_Prophecy%2C_copy_D%2C_object_1_%28Bentley_1%2C_Erdman_i%2C_Keynes_i%29_British_Museum.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Ancient of Days (1794)</p>
+                                    William Blake
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Blake_Dante_Hell_V.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Circle of the Lustful: Francesca da Rimini (‘The Whirlwind of Lovers’) (c. 1824-1827)</p>
+                                    William Blake
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/John_Bauer_1915.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">"Look at them," troll mother said. "Look at my sons! You won't find more beautiful trolls on this side of the moon."</p>
+                                    John Bauer
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Kittelsen_-_N%C3%B8kken_%28Nasjonalmuseet%292.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Nøkken (1904)</p>
+                                    Theodor Kittelsen
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Siegfried_and_the_Twilight_of_the_Gods_p_110.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Siegfried leaving Brünnhilde (1911)</p>
+                                    Arthur Rackham
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Rhinegold_and_the_Valkyries_p_072.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Rhinemaidens (1910)</p>
+                                    Arthur Rackham
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Herbert_Draper_-_The_Lament_for_Icarus_-_Google_Art_Project.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Lament for Icarus (1898)</p>
+                                    Herbert James Draper
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Ilya_Repin_-_Sadko_-_Google_Art_Project_levels_adjustment_2.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Sadko (1876)</p>
+                                    Illya Repin
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Ivan the Terrible and His Son Ivan (1885)</p>
+                                    Illya Repin
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Konstantin_Savitskiy_Inok_1897.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Inok (1897)</p>
+                                    Konstantin Savitskiy
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <!-- Room 5 -->
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Albert_Lynch_-_Jeanne_d%27Arc.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Jeanne d'Arc (1903)</p>
+                                    Albert Lynch
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Girl with a Pearl Earring (c. 1665)</p>
+                                    Johannes Vermeer
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_-_Google_Art_Project.jpg/960px-Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_-_Google_Art_Project.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Idealised Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph) (c. 1480–1485)</p>
+                                    Sandro Botticelli
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/The_Denial_of_Saint_Peter-Caravaggio_%281610%29.jpg/1280px-The_Denial_of_Saint_Peter-Caravaggio_%281610%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">The Denial of Saint Peter (1610)</p>
+                                    Caravaggio
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/500px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Saturn Devouring His Son (c. 1820–1823)</p>
+                                    Francisco Goya
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Joseph_Mallord_William_Turner_auto-retrato.jpg/960px-Joseph_Mallord_William_Turner_auto-retrato.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Self-portrait (c. 1799)</p>
+                                    Joseph Mallord William Turner
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="mySlides">
+                        <figure>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Mallord_William_Turner_081.jpg" alt="">
+                            <figcaption>
+                                <div class="captext">
+                                    <p class="title">Snow Storm: Hannibal and his Army Crossing the Alps (1812)</p>
+                                    Joseph Mallord William Turner
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </div>
+<div class="mySlides"><figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Joseph_Wright_of_Derby_-_Vesuvius_in_Eruption%2C_with_a_View_over_the_Islands_in_the_Bay_of_Naples_-_Google_Art_Project.jpg/1280px-Joseph_Wright_of_Derby_-_Vesuvius_in_Eruption%2C_with_a_View_over_the_Islands_in_the_Bay_of_Naples_-_Google_Art_Project.jpg" alt=""><figcaption><div class="captext"><p class="title">Vesuvius in Eruption with a View over the Islands in the Bay of Naples (c.1776-1780)</p>Joseph Wright of Derby</div></figcaption></figure></div>
+<div class="mySlides"><figure><img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Joseph_Wright_of_Derby_-_Vesuvius_from_Posillipo_-_Google_Art_Project.jpg" alt=""><figcaption><div class="captext"><p class="title">Vesuvius from Posillipo by Moonlight (1774)</p>Joseph Wright of Derby</div></figcaption></figure></div>
+                    <!-- End Rooms -->
+                    <a class="prev" onclick="plusSlides(-1)">❮</a>
+                    <a class="next" onclick="plusSlides(1)">❯</a>
+                    <script>
+                        window.addEventListener("keydown", function(e) {
+                            if (e.keyCode === 39) {
+                                plusSlides(1);
+                                // modal will go forward a slide when user press Arrow Right key 
+                            } else if (e.keyCode === 37) {
+                                plusSlides(-1);
+                                // modal will go back a slide when user press Arrow Left key
+                            } else if (e.keyCode === 27) {
+                                closeModal();
+                                // modal will be closed when user press Escape key
+                            } else if (e.keyCode === 13) {
+                                openModal();
+                                // modal will be open when user press Enter key
+                            }
+                        });
+                    </script>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

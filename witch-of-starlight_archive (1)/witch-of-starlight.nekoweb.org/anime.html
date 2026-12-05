@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><script src="/.nekoweb-api/static/site.js" defer></script>
+  <link rel="shortcut icon" href="https://witch-of-starlight.neocities.org/Keke.webp">
+  <link rel="stylesheet" type="text/css" href="style.css">
+   <link rel="stylesheet" type="text/css" href="carousel.css">
+    <script src="loader.js" defer></script> 
+     <script src="games.js" ></script> 
+<link rel="stylesheet" type="text/css" href="medialog.css">
+<style>
+.mediabox p{font-weight:700;font-size:1rem;margin: 0 0 10px 0;}	
+</style>
+   <title>Anime</title>
+</head>
+<body onload="loader()">
+<div id="loader"><p class="loadtext">Please Wait Warmly!</p></div>
+<div style="display:none;" id="loaderdiv">  
+<div class="container">
+  <header>
+  <h1>Witch of Starlight</h1>
+  </header>
+<main>
+<div class="guile-shaped-box"><img src="anime/homura.png" style="padding-top:10px;padding-left:15px;" class="guile" alt=""></div>
+<h2>Anime</h2>
+<div class="guile-shaped-box"><img src="anime/madoka.png"  style="padding-top:10px;" class="guile" alt=""></div>
+<div class="hover">
+<a href="#Watching">Watching</a>&nbsp;
+<a href="#Watched">Watched</a>&nbsp;
+<a href="#Watchlist">Watchlist</a>&nbsp;
+</div>
+<button class="btn activeID shine" onclick="filterSelection('all')"><h4>All</h4></button>
+<button class="btn shine" onclick="filterSelection('3')"><h4>★★★</h4></button>
+<button class="btn shine" onclick="filterSelection('4')"><h4>★★★★</h4></button>
+<button class="btn shine" onclick="filterSelection('5')"><h4>★★★★★</h4></button>
+<br>
+<div id="Watching" class=pk-sprite-box><img src="anime/homura.gif" class="pk-sprite" alt=""></div>
+<h3>Watching</h3>
+<div class=pk-sprite-box><img src="anime/madoka.gif" class="pk-sprite" style="transform:rotateY(180deg);" alt=""></div>
+<div id="manga-container1" class="media-grid"></div>
+<div id="Watched" class=pk-sprite-box><img src="anime/sayaka.gif" class="pk-sprite" style="padding-left:50px;" alt=""></div>
+<h3>Watched</h3>
+<div class=pk-sprite-box><img src="anime/kyoko.gif" class="pk-sprite" style="transform:rotateY(180deg);" alt=""></div>
+<div id="manga-container2" class="media-grid"></div>
+<div id="Watchlist" class=pk-sprite-box><img src="anime/mami.gif" class="pk-sprite" alt=""></div>
+<h3>Watchlist</h3>
+<div class=pk-sprite-box><img src="anime/homura(another).gif" class="pk-sprite" style="transform:rotateY(180deg);" alt=""></div>
+<div id="manga-container3" class="media-grid"></div>
+</main>
+  <div id="sidebar2">
+<!--# include file="outlinks.html" -->
+<hr>
+<p class="shine">Recently Watched/Read</p>
+<div class="mediabox"><ws-widget type="anilist-activity" iid="19238" embed="script"></ws-widget></div>
+<hr>
+<img src="anime/sailor-moon.gif" alt="Members of the Sailor Guardians">
+<hr>
+</div>
+  <div id="sidebar1">
+<!--# include file="navbar.html" -->
+  <a href="https://tamanotchi.world/28156c"><img src="https://tamanotchi.world/i2/28156" alt="It's tamaNOTchi! Click to feed!"></a>
+  <a href="https://bungle.online/clique"><img src="Angel.png" alt="Angel resting upon a computer"></a>
+  <img src="sakura-card-captor.gif" id="sakura" alt="">
+  <hr>
+  <iframe src="https://witchofstarlight.atabook.org/" style="width:90%;height:175px"></iframe>
+<hr>
+<img src="anime/gits.png" alt="Major Motoko Kusanagi sitting on a Fuchikoma">
+<hr>
+</div>
+<!--# include file="footer.html" -->
+</div></div>
+<script src="anime/watching.js" defer></script> 
+<script src="anime/watched.js" defer></script> 
+<script src="anime/watchlist.js" defer></script>
+</body></html>
